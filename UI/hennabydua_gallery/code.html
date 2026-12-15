@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — HennaByDua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C5963B',
+        'gold-soft': '#FFEED8',
+        'gold-deep': '#7C5800',
+        'henna-umber': '#5C2E14',
+        'light-primary': '#062516',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D3B2A',
+        'light-on-primary-container': '#E8F5EC',
+        'light-secondary': '#4E644B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E8D4',
+        'light-on-secondary-container': '#21351F',
+        'light-tertiary': '#7C5800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDEA8',
+        'light-on-tertiary-container': '#271900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#211B10',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#E6D8C7',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF2E2',
+        'light-surface-container': '#FAECDA',
+        'light-surface-container-high': '#F4E6D4',
+        'light-surface-container-highest': '#EFE0CF',
+        'light-on-surface': '#211B10',
+        'light-surface-variant': '#E6DDD0',
+        'light-on-surface-variant': '#4E4539',
+        'light-outline': '#727973',
+        'light-outline-variant': '#D2C5B4',
+        'light-inverse-surface': '#1D3B2A',
+        'light-inverse-on-surface': '#FDEFDD',
+        'light-inverse-primary': '#ADCFB7',
+        'light-shadow': '#211B10',
+        'light-scrim': '#062516',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Luxury Header -->
+  <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant/60">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKw_VzhfabxwyKIm6vrWdbPWdVMgxpUM7VpghWBM0GSTz_TVjWY9gllbxsr9d750PhqwI3YdMtYVqrPtx4wXLWa4JShv7KZqlv2dhZ3T0roe9CCUsdJQg7FY146K0V6nwbw0r3Tsns-Yif5MdJIr5aPZxdpJfiDX3Ftp6NzrYiCjZQu9QCjRibdnuMeeuc8UwVv5fs443QWG030qFRts5RzDJdx5KoMFL-3tQk-Nsr8sJCFygBo_KCvA3s" alt="HennaByDua Logo" class="w-12 h-12 rounded-full object-cover border border-gold-accent/70 shadow-sm">
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">HennaByDua</span>
+          <span class="font-label text-label-sm text-light-secondary tracking-widest uppercase mt-0.5" data-design-text-token="label-sm">Mehndi Atelier</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+        <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <div class="relative group">
+          <a href="../services/Services.html" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span>Services</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/70 shadow-lg p-gutter-sm flex flex-col gap-1">
+              <a href="../services/Services.html#bridal" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Bridal Mehndi</a>
+              <a href="../services/Services.html#arabic" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Arabic Mehndi</a>
+              <a href="../services/Services.html#traditional" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Traditional Mehndi</a>
+              <a href="../services/Services.html#engagement" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Engagement &amp; Party</a>
+              <a href="../services/Services.html#custom" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Custom Mehndi Designs</a>
+            </div>
+          </div>
+        </div>
+        <a href="../gallery/Gallery.html" class="font-label text-label-lg text-light-primary border-b-2 border-gold-accent pb-1" data-design-text-token="label-lg">Gallery</a>
+        <div class="relative group">
+          <a href="../courses/Courses.html" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span>Courses</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/70 shadow-lg p-gutter-sm flex flex-col gap-1">
+              <a href="../courses/Courses.html#foundations" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Organic Henna Foundations</a>
+              <a href="../courses/Courses.html#bridal-mastery" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Bridal Mastery Intensive</a>
+              <a href="../courses/Courses.html#private" class="px-3 py-2 rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">1-on-1 Atelier Mentorship</a>
+            </div>
+          </div>
+        </div>
+        <a href="../contact/ContactBooking.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../contact/ContactBooking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shadow-sm">
+          <span data-design-text-token="label-lg">Book Appointment</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden class="lg:hidden bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-lg py-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="../home/Home.html" class="py-2 font-label text-label-lg text-light-on-surface-variant">Home</a>
+        <a href="../about/AboutUs.html" class="py-2 font-label text-label-lg text-light-on-surface-variant">About Us</a>
+        <a href="../services/Services.html" class="py-2 font-label text-label-lg text-light-on-surface-variant">Services</a>
+        <a href="../gallery/Gallery.html" class="py-2 font-label text-label-lg text-light-primary">Gallery</a>
+        <a href="../courses/Courses.html" class="py-2 font-label text-label-lg text-light-on-surface-variant">Courses</a>
+        <a href="../contact/ContactBooking.html" class="py-2 font-label text-label-lg text-light-on-surface-variant">Contact &amp; Booking</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Header & Category Filters -->
+    <section class="py-section-sm lg:py-16 bg-light-surface-container-low border-b border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest">Curated Portfolio</span>
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface">Design Gallery</h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+            Explore real bridal stains, architectural mandalas, and custom motifs. Select any photograph for a full-size preview.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Gallery Category Filters">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">All Designs</button>
+          <button type="button" data-filter="bridal" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">Bridal</button>
+          <button type="button" data-filter="arabic" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">Arabic</button>
+          <button type="button" data-filter="traditional" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">Traditional</button>
+          <button type="button" data-filter="engagement" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">Engagement</button>
+          <button type="button" data-filter="custom" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">Custom</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Masonry-Style Gallery Grid -->
+    <section class="py-section-sm lg:py-section-lg bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div id="masonry-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg space-y-gutter-lg">
+
+          <figure data-category="bridal" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Royal Lotus Bridal Hands" data-subtitle="Bridal Mehndi · 48hr Mahogany Stain" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAtXZbQ9OxYoHqU-toVw7iFe87Q6OGQ-6X9VJw9BQURPFEbyqAgBx31UZkqXQPaWZDKRIsSyQGzT4Xp3WQ65PfRb4PRWNT_V2JkqgVcVI0-sa7BnHb-e--VvxAripXMuiFKL1GWuF0fNaHyyYCvw1vXviHjzp5MwBf_JRwMGV7Q2h_0A9Ge1ibP9Lv8OdMYhAE3g4lrBHLwJycMw0hHE3-KrosZQoEBr2LphgOdY2BCZb-z2rvP6Zbd7peUdQ" data-stitch-original-data-src="608c2c39d00c00cf===../../images/hero_bridal_mehndi.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtXZbQ9OxYoHqU-toVw7iFe87Q6OGQ-6X9VJw9BQURPFEbyqAgBx31UZkqXQPaWZDKRIsSyQGzT4Xp3WQ65PfRb4PRWNT_V2JkqgVcVI0-sa7BnHb-e--VvxAripXMuiFKL1GWuF0fNaHyyYCvw1vXviHjzp5MwBf_JRwMGV7Q2h_0A9Ge1ibP9Lv8OdMYhAE3g4lrBHLwJycMw0hHE3-KrosZQoEBr2LphgOdY2BCZb-z2rvP6Zbd7peUdQ" alt="Royal Lotus Bridal Hands" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Royal Lotus Bridal</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bridal</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="bridal" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Symmetrical Lotus Palm" data-subtitle="Bridal · Fine-Line Mandala" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC9ZcPGQQsuLJa_C-7WUgzcgFIIyuCGkv9yAZ_UuAuDk69CPI8I8LiNjF23feGZA4130S7_gaGmDKXmLISF7IN5vqxE2KjM1L_lY6PujxCkDfOSOhGlUOAOdf-yQNqXwC8L8PPhu5a34ExZANNLkPw5_oly8hznxwtjb2Oczu-Cuyy8EXnw6icnRvYS0ckj0klPA29E29BF768lLIuhO1Uz0iFIB9ND6LncSUsPcS_lbAnNZMwEErjg4t9TdPw" data-stitch-original-data-src="5997754941053239===../../images/gallery_lotus_palm.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9ZcPGQQsuLJa_C-7WUgzcgFIIyuCGkv9yAZ_UuAuDk69CPI8I8LiNjF23feGZA4130S7_gaGmDKXmLISF7IN5vqxE2KjM1L_lY6PujxCkDfOSOhGlUOAOdf-yQNqXwC8L8PPhu5a34ExZANNLkPw5_oly8hznxwtjb2Oczu-Cuyy8EXnw6icnRvYS0ckj0klPA29E29BF768lLIuhO1Uz0iFIB9ND6LncSUsPcS_lbAnNZMwEErjg4t9TdPw" alt="Symmetrical Lotus Palm" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Symmetrical Lotus Palm</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bridal</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="arabic" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Flowing Arabic Floral Vine" data-subtitle="Arabic · Negative Space Shading" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAESIafPBXwbFzwkwxmzLdzQPZJBXF6Fm4xnB2qC3YqUfVL8PSVGMwHVLZY9eRB1tRCBpvBvuu0gpx1dVEdgyViXWDd4TLh4N1ySyXknGIGqKa6JR1AYF0AxPYwJRENBrT7UYUlT7HLJWwenV9WY1VAnYWMKa56DYGDaQwPXtdAbnHu6-EjVYmBn_tZ2SqENtOva0O1WF1k1Uj-6VQuQvCf2FuczV9nk4rHuwg_hzM1BSiIBipUibiykA" data-stitch-original-data-src="12c261476997f007===../../images/service_arabic.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAESIafPBXwbFzwkwxmzLdzQPZJBXF6Fm4xnB2qC3YqUfVL8PSVGMwHVLZY9eRB1tRCBpvBvuu0gpx1dVEdgyViXWDd4TLh4N1ySyXknGIGqKa6JR1AYF0AxPYwJRENBrT7UYUlT7HLJWwenV9WY1VAnYWMKa56DYGDaQwPXtdAbnHu6-EjVYmBn_tZ2SqENtOva0O1WF1k1Uj-6VQuQvCf2FuczV9nk4rHuwg_hzM1BSiIBipUibiykA" alt="Flowing Arabic Floral Vine" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Arabic Floral Vine</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Arabic</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="traditional" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Rajasthani Peacock Heritage" data-subtitle="Traditional · Full Palm &amp; Fingers" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDryt-0kX2JMr54ThZRDVmaV0q4cWv71v08IHPW7xPAqC3r4vsFyGuaxu28BtHqREOCU6IN-qeI8wWVhj0uc6-T7KjXdtcevFUYijPgvmSp7TRQk4sw23hA5uBAssagPv5O75j70_v-YDQFIr4XcZQYsRqDdbv35ph5O1TQeMo9LN-6a3Dkk1RiEZ7oa2aAiNtvfUuPUXu2UzZRTNwvBpf8GjR-UTcl_MELUaw-nevuC6zHYue_nuyznNuHjcB7" data-stitch-original-data-src="78d69538c8b48fd1===../../images/service_traditional.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDryt-0kX2JMr54ThZRDVmaV0q4cWv71v08IHPW7xPAqC3r4vsFyGuaxu28BtHqREOCU6IN-qeI8wWVhj0uc6-T7KjXdtcevFUYijPgvmSp7TRQk4sw23hA5uBAssagPv5O75j70_v-YDQFIr4XcZQYsRqDdbv35ph5O1TQeMo9LN-6a3Dkk1RiEZ7oa2aAiNtvfUuPUXu2UzZRTNwvBpf8GjR-UTcl_MELUaw-nevuC6zHYue_nuyznNuHjcB7" alt="Rajasthani Peacock Heritage" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Rajasthani Peacock</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Traditional</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="bridal" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Bridal Payal Feet Mehndi" data-subtitle="Bridal Feet · Anklet Lacework" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCibYfktLG19f9fQYZEYKNwjlFYgu2NzEapoEe9DCpLPObhR6xqa1OFRXSIFg4PM-df4N8ACoBbgaJAdOCxFRB74NuG7q3KVta-YVfO_tuA4gK25xeqaHaYC9ePu5uCNHpkZilXllNazapqMaB34ulENYlxPZjDS3kXMwqjExl-irg22ajVoNoSY_C71YtwzIaebwZl-QuMZ5jY2Wz0j_l4I-kNc-SH0e0ElMghhpTMD6xcfb4qUzRZktUGZg8" data-stitch-original-data-src="219443a6618f8420===../../images/gallery_feet_mehndi.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCibYfktLG19f9fQYZEYKNwjlFYgu2NzEapoEe9DCpLPObhR6xqa1OFRXSIFg4PM-df4N8ACoBbgaJAdOCxFRB74NuG7q3KVta-YVfO_tuA4gK25xeqaHaYC9ePu5uCNHpkZilXllNazapqMaB34ulENYlxPZjDS3kXMwqjExl-irg22ajVoNoSY_C71YtwzIaebwZl-QuMZ5jY2Wz0j_l4I-kNc-SH0e0ElMghhpTMD6xcfb4qUzRZktUGZg8" alt="Bridal Payal Feet Mehndi" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Payal Bridal Feet</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bridal</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="engagement" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Nikkah Floral Jaali" data-subtitle="Engagement · Delicate Wrist Lace" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDGjsGXn8MWgKml4nNukSu-iN-Xs-qjbOivV7sX-Zsv8LWL8O1fs1TWLvm8b9MB3DUO3K2DBtwFbiSId_iNMFVUCz2n6DHBAtLcpfbxkSCAwPiwRZY3d1qrFwDy0GoXVmmIG7QUonkQg-VRro3cSCCr67YsLamEV2BjDDcUJuTElLPdn9ALm1H6SP9mzQquICswtG_7pqmadex22xULB1J0wzDCU5PNRngalWjF11qSbfv3Y4gmLId7MaA_ses" data-stitch-original-data-src="3376438f2fb241c5===../../images/service_engagement.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGjsGXn8MWgKml4nNukSu-iN-Xs-qjbOivV7sX-Zsv8LWL8O1fs1TWLvm8b9MB3DUO3K2DBtwFbiSId_iNMFVUCz2n6DHBAtLcpfbxkSCAwPiwRZY3d1qrFwDy0GoXVmmIG7QUonkQg-VRro3cSCCr67YsLamEV2BjDDcUJuTElLPdn9ALm1H6SP9mzQquICswtG_7pqmadex22xULB1J0wzDCU5PNRngalWjF11qSbfv3Y4gmLId7MaA_ses" alt="Nikkah Floral Jaali" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Nikkah Floral Jaali</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Engagement</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="custom" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Botanical Forearm Silhouette" data-subtitle="Custom · Organic Eucalyptus Motifs" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCBR1RIL1Hbif1axCbpQsmtCpmxTjUJ-vrAcZPYzNhV8Nn7ct3Y6PKJ4UIQC2uow78hp3RbN-Vl0j52KM2BAAdZ0aJinJ5NtEsClEPSeK7sQ3_fD8Gr0U6RijVAS4YSADpEM1XD3KPBEfxtMjiKGk3eoSJCeD2tON_NWCa30ZnGX7eDU985faj68T-iNgD3cSDRiyEdq7INrPJd4sNyjfJExThxpANf9WkXh3WqRxoEffvQfb9rqNk8Bg" data-stitch-original-data-src="c52bfd47384b441b===../../images/service_custom.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBR1RIL1Hbif1axCbpQsmtCpmxTjUJ-vrAcZPYzNhV8Nn7ct3Y6PKJ4UIQC2uow78hp3RbN-Vl0j52KM2BAAdZ0aJinJ5NtEsClEPSeK7sQ3_fD8Gr0U6RijVAS4YSADpEM1XD3KPBEfxtMjiKGk3eoSJCeD2tON_NWCa30ZnGX7eDU985faj68T-iNgD3cSDRiyEdq7INrPJd4sNyjfJExThxpANf9WkXh3WqRxoEffvQfb9rqNk8Bg" alt="Botanical Forearm Silhouette" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Botanical Forearm</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Custom</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="custom" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Minimalist Mandala Back-Hand" data-subtitle="Party &amp; Custom · Finger Jewelry" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC-p0g-6QhP-a_0vFo2Q5UcOsTxCdCVOKJcWGNGF6OIXo8Epjta5ce2kp8snbdm-NyyXRzBlaQq06X7oFleOFAPYBVC52Z_sZ5hpRPPfb6BWbE19OSX5NXamz2JXVBqYP9sWjLRs-o6c_Ea81sgdCxMjPMBpviIgz4DNx44vQggzcC2qeaJcwfyS6QRGxYR5jWMBNvlgxLSws13BEXete_Ooa8JWAW_td76cJm67UBvAzVTeQnM6-Aq" data-stitch-original-data-src="8e62790331518029===../../images/service_party.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-p0g-6QhP-a_0vFo2Q5UcOsTxCdCVOKJcWGNGF6OIXo8Epjta5ce2kp8snbdm-NyyXRzBlaQq06X7oFleOFAPYBVC52Z_sZ5hpRPPfb6BWbE19OSX5NXamz2JXVBqYP9sWjLRs-o6c_Ea81sgdCxMjPMBpviIgz4DNx44vQggzcC2qeaJcwfyS6QRGxYR5jWMBNvlgxLSws13BEXete_Ooa8JWAW_td76cJm67UBvAzVTeQnM6-Aq" alt="Minimalist Mandala Back-Hand" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Minimalist Mandala</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Custom</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="bridal" class="gallery-item break-inside-avoid group relative rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm cursor-pointer" data-title="Full-Arm Bridal Story" data-subtitle="Bridal · Custom Couple Motif" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCCilMEIxJF4ouwiZgByqEElEwj_tHiOSuwgHQdeU8bn9VZNj4ztA80-aAZwQCFKFpdVtdHgJLBPOuH7hErzBbWJ7wXpACON6fD6FyXM3E80-mggNzlO6lSIczJG_MTBZvxBFHszcdZZB5uO1wuCdyCZnJs1KGbHSMfBm_7vc1kVRvZD-zQHV3a5QlIIOBS5JycsUstKqhkA5qHu1pCsj4ORz3InQYiyyQmKTVWN-q3bnPEun58QFvW" data-stitch-original-data-src="90867ca8d5d005e3===../../images/service_bridal.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCilMEIxJF4ouwiZgByqEElEwj_tHiOSuwgHQdeU8bn9VZNj4ztA80-aAZwQCFKFpdVtdHgJLBPOuH7hErzBbWJ7wXpACON6fD6FyXM3E80-mggNzlO6lSIczJG_MTBZvxBFHszcdZZB5uO1wuCdyCZnJs1KGbHSMfBm_7vc1kVRvZD-zQHV3a5QlIIOBS5JycsUstKqhkA5qHu1pCsj4ORz3InQYiyyQmKTVWN-q3bnPEun58QFvW" alt="Full-Arm Bridal Story" class="w-full h-auto object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Full-Arm Bridal Story</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bridal</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary">zoom_in</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Large Image Preview Lightbox -->
+  <div id="lightbox" hidden class="fixed inset-0 z-50 bg-light-scrim/85 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="relative bg-light-surface-container-lowest rounded-xl max-w-3xl w-full overflow-hidden shadow-2xl border border-gold-accent/40">
+      <button id="lightbox-close" type="button" aria-label="Close preview" class="absolute top-4 right-4 z-10 inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface/90 text-light-on-surface hover:bg-light-surface border border-light-outline-variant shadow">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <img id="lightbox-img" src alt class="w-full max-h-[716px] object-contain bg-light-surface-container-low" data-stitch-vh="max-h-[716px]===max-h-[70vh]">
+      <div class="p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div>
+          <h3 id="lightbox-title" class="font-headline text-headline-md text-light-on-surface"></h3>
+          <p id="lightbox-subtitle" class="font-body text-body-sm text-light-on-surface-variant"></p>
+        </div>
+        <a href="../contact/ContactBooking.html" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Book This Style</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Luxury Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-gold-accent/30">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section-sm grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKw_VzhfabxwyKIm6vrWdbPWdVMgxpUM7VpghWBM0GSTz_TVjWY9gllbxsr9d750PhqwI3YdMtYVqrPtx4wXLWa4JShv7KZqlv2dhZ3T0roe9CCUsdJQg7FY146K0V6nwbw0r3Tsns-Yif5MdJIr5aPZxdpJfiDX3Ftp6NzrYiCjZQu9QCjRibdnuMeeuc8UwVv5fs443QWG030qFRts5RzDJdx5KoMFL-3tQk-Nsr8sJCFygBo_KCvA3s" alt="HennaByDua" class="w-11 h-11 rounded-full object-cover border border-gold-accent/70">
+          <span class="font-headline text-headline-sm text-light-on-primary">HennaByDua</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary-container">Bespoke bridal, traditional, and contemporary organic mehndi artistry &amp; accredited training atelier.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-md text-gold-soft uppercase tracking-wider">Explore</h3>
+        <a href="../home/Home.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">Home</a>
+        <a href="../about/AboutUs.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">About Dua</a>
+        <a href="../services/Services.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">Services</a>
+        <a href="../gallery/Gallery.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">Design Gallery</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-md text-gold-soft uppercase tracking-wider">Atelier</h3>
+        <a href="../courses/Courses.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">Mehndi Courses</a>
+        <a href="../contact/ContactBooking.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">Book Appointment</a>
+        <a href="../contact/ContactBooking.html#whatsapp" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary">WhatsApp Concierge</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-md text-gold-soft uppercase tracking-wider">Connect</h3>
+        <p class="font-body text-body-sm text-light-on-primary-container">studio@hennabydua.com</p>
+        <p class="font-mono text-mono-md text-light-on-primary-container">+1 (555) 234-8910</p>
+        <p class="font-body text-body-sm text-light-on-primary-container">By Private Appointment · Tue–Sun</p>
+      </div>
+    </div>
+    <div class="border-t border-light-on-primary/10 py-gutter-md px-gutter-lg text-center">
+      <p class="font-body text-body-sm text-light-on-primary-container">© 2026 HennaByDua Mehndi Atelier. All rights reserved.</p>
+    </div>
+  </footer>
+
+</div>
+<script>
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.hasAttribute('hidden');
+      if (isHidden) { mobileMenu.removeAttribute('hidden'); menuBtn.setAttribute('aria-expanded', 'true'); }
+      else { mobileMenu.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); }
+    });
+  }
+
+  // Category Filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-filter');
+      filterBtns.forEach(b => {
+        b.classList.remove('bg-light-primary', 'text-light-on-primary');
+        b.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      });
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+
+      galleryItems.forEach(item => {
+        if (target === 'all' || item.getAttribute('data-category') === target) {
+          item.removeAttribute('hidden');
+        } else {
+          item.setAttribute('hidden', '');
+        }
+      });
+    });
+  });
+
+  // Lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbTitle = document.getElementById('lightbox-title');
+  const lbSub = document.getElementById('lightbox-subtitle');
+  const lbClose = document.getElementById('lightbox-close');
+
+  galleryItems.forEach(item => {
+    item.addEventListener('click', () => {
+      lbImg.src = item.getAttribute('data-src');
+      lbImg.alt = item.getAttribute('data-title');
+      lbTitle.textContent = item.getAttribute('data-title');
+      lbSub.textContent = item.getAttribute('data-subtitle');
+      lightbox.removeAttribute('hidden');
+    });
+  });
+  lbClose.addEventListener('click', () => lightbox.setAttribute('hidden', ''));
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.setAttribute('hidden', ''); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.setAttribute('hidden', ''); });
+</script>
+
+
+</body></html>

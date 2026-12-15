@@ -11,31 +11,31 @@
      White:             #FFFFFF
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=PT+Sans:wght@400;700&family=Source+Code+Pro:wght@500&display=swap');
 
 /* --- CSS VARIABLES --- */
 :root {
-  --color-cream: #FFF5E8;
-  --color-cream-soft: #FCF8F2;
-  --color-beige: #F3E3CC;
-  --color-beige-light: #FAF2E6;
-  --color-chocolate: #4A2414;
-  --color-chocolate-light: #683823;
-  --color-dark-brown: #2D160D;
-  --color-antique-gold: #B88646;
-  --color-light-gold: #D6AD70;
-  --color-gold-pale: #F8F2E7;
-  --color-gold-glow: rgba(184, 134, 70, 0.18);
+  --color-cream: #FFF8F3;
+  --color-cream-soft: #FFF2E2;
+  --color-beige: #F4E6D4;
+  --color-beige-light: #FAECDA;
+  --color-chocolate: #062516;
+  --color-chocolate-light: #1D3B2A;
+  --color-dark-brown: #062516;
+  --color-antique-gold: #C5963B;
+  --color-light-gold: #FFEED8;
+  --color-gold-pale: #F4E6D4;
+  --color-gold-glow: rgba(197, 150, 59, 0.24);
   --color-white: #FFFFFF;
-  --color-text-dark: #2D160D;
-  --color-text-body: #4A332A;
-  --color-text-muted: #7A5C4E;
-  --color-border: rgba(184, 134, 70, 0.28);
-  --color-border-light: rgba(74, 36, 20, 0.08);
+  --color-text-dark: #211B10;
+  --color-text-body: #4E4539;
+  --color-text-muted: #727973;
+  --color-border: rgba(197, 150, 59, 0.32);
+  --color-border-light: rgba(210, 197, 180, 0.72);
 
   --font-heading: 'Cormorant Garamond', Georgia, serif;
-  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-script: 'Alex Brush', cursive;
+  --font-body: 'PT Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-script: 'Cormorant Garamond', Georgia, serif;
 
   --shadow-sm: 0 4px 16px rgba(45, 22, 13, 0.05);
   --shadow-md: 0 12px 32px rgba(45, 22, 13, 0.08);
@@ -416,7 +416,7 @@ p:last-child {
   width: 100%;
   z-index: 1000;
   transition: background-color 0.4s ease, box-shadow 0.4s ease, padding 0.4s ease;
-  padding: 18px 0;
+  padding: 12px 0;
   background: rgba(255, 245, 232, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -424,7 +424,7 @@ p:last-child {
 }
 
 .site-header.scrolled {
-  padding: 10px 0;
+  padding: 8px 0;
   background: rgba(255, 245, 232, 0.98);
   box-shadow: 0 6px 26px rgba(45, 22, 13, 0.08);
   border-bottom: 1px solid rgba(184, 134, 70, 0.35);
@@ -444,8 +444,8 @@ p:last-child {
 }
 
 .brand-logo-img {
-  width: 54px;
-  height: 54px;
+  width: 48px;
+  height: 48px;
   border-radius: var(--radius-full);
   border: 1.5px solid var(--color-antique-gold);
   box-shadow: 0 2px 10px rgba(184, 134, 70, 0.2);
@@ -466,7 +466,7 @@ p:last-child {
   font-family: var(--font-heading);
   font-size: 1.6rem;
   font-weight: 700;
-  color: var(--color-chocolate);
+  color: var(--color-text-dark);
   line-height: 1.1;
   letter-spacing: 0.02em;
 }
@@ -491,8 +491,8 @@ p:last-child {
 }
 
 .nav-link {
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 700;
   color: var(--color-text-dark);
   padding: 8px 0;
   display: flex;
@@ -650,11 +650,11 @@ p:last-child {
   background-color: var(--color-dark-brown);
   background-image: linear-gradient(
     90deg,
-    rgba(35, 16, 9, 0.88) 0%,
-    rgba(38, 17, 10, 0.72) 48%,
-    rgba(45, 22, 13, 0.25) 78%,
-    rgba(45, 22, 13, 0.1) 100%
-  ), url('../images/hero.jpg');
+    rgba(6, 37, 22, 0.96) 0%,
+    rgba(29, 59, 42, 0.82) 48%,
+    rgba(29, 59, 42, 0.32) 78%,
+    rgba(6, 37, 22, 0.12) 100%
+  ), url('../images/hero-luxury.jpg');
   background-size: cover;
   background-position: right center;
   background-attachment: fixed;
@@ -763,20 +763,20 @@ p:last-child {
 
 /* --- BREADCRUMB & INNER HERO --- */
 .page-hero {
-  padding-top: 150px;
-  padding-bottom: 80px;
-  background-color: var(--color-chocolate);
+  padding-top: 142px;
+  padding-bottom: 72px;
+  background-color: var(--color-beige-light);
   background-image: linear-gradient(
     135deg,
-    rgba(45, 22, 13, 0.92) 0%,
-    rgba(74, 36, 20, 0.88) 100%
-  ), url('../images/hero.jpg');
+    rgba(255, 242, 226, 0.96) 0%,
+    rgba(250, 236, 218, 0.92) 100%
+  ), url('../images/hero-luxury.jpg');
   background-size: cover;
   background-position: center;
-  color: var(--color-cream);
+  color: var(--color-text-dark);
   text-align: center;
   position: relative;
-  border-bottom: 2px solid var(--color-antique-gold);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .breadcrumb-list {
@@ -785,7 +785,7 @@ p:last-child {
   justify-content: center;
   gap: 10px;
   font-size: 0.85rem;
-  color: var(--color-beige);
+  color: var(--color-text-muted);
   margin-bottom: 14px;
 }
 
@@ -799,7 +799,7 @@ p:last-child {
 }
 
 .page-hero-title {
-  color: var(--color-cream);
+  color: var(--color-text-dark);
   font-size: clamp(2.4rem, 4.5vw, 3.8rem);
   margin-bottom: 12px;
 }
@@ -807,7 +807,7 @@ p:last-child {
 .page-hero-description {
   max-width: 640px;
   margin: 0 auto;
-  color: var(--color-beige);
+  color: var(--color-text-muted);
   font-size: 1.1rem;
   font-weight: 300;
 }
@@ -937,7 +937,7 @@ p:last-child {
 
 .service-card {
   background: var(--color-white);
-  border-radius: var(--radius-lg);
+  border-radius: 20px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   border: 1px solid var(--color-border-light);
@@ -1208,7 +1208,7 @@ p:last-child {
 
 .gallery-item {
   position: relative;
-  border-radius: var(--radius-md);
+  border-radius: 16px;
   overflow: hidden;
   background: var(--color-dark-brown);
   height: 340px;
@@ -1878,7 +1878,7 @@ p:last-child {
 /* Booking Form */
 .booking-form-card {
   background: var(--color-white);
-  border-radius: var(--radius-xl);
+  border-radius: 20px;
   padding: 44px;
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-md);
@@ -1920,7 +1920,7 @@ p:last-child {
 
 .form-control:focus {
   background: var(--color-white);
-  border-color: var(--color-antique-gold);
+  border-color: var(--color-chocolate);
   box-shadow: 0 0 0 3px var(--color-gold-glow);
 }
 
@@ -2114,7 +2114,7 @@ textarea.form-control {
 
 /* --- FOOTER --- */
 .site-footer {
-  background-color: var(--color-dark-brown);
+  background-color: #062516;
   color: var(--color-cream);
   padding-top: 80px;
   padding-bottom: 30px;
