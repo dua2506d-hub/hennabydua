@@ -589,6 +589,11 @@ p:last-child {
   display: flex;
   align-items: center;
   gap: 16px;
+  flex-shrink: 0;
+}
+
+.nav-actions .btn {
+  white-space: nowrap;
 }
 
 /* Mobile Toggle Hamburger */
@@ -650,14 +655,14 @@ p:last-child {
   background-color: var(--color-dark-brown);
   background-image: linear-gradient(
     90deg,
-    rgba(6, 37, 22, 0.96) 0%,
-    rgba(29, 59, 42, 0.82) 48%,
-    rgba(29, 59, 42, 0.32) 78%,
-    rgba(6, 37, 22, 0.12) 100%
-  ), url('../images/gallery/fullhand-3.webp');
+    rgba(6, 37, 22, 0.95) 0%,
+    rgba(18, 48, 32, 0.86) 38%,
+    rgba(14, 42, 28, 0.55) 70%,
+    rgba(6, 37, 22, 0.45) 100%
+  ), url('../images/hero-bridal.webp');
   background-size: cover;
-  background-position: right center;
-  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
   color: var(--color-cream);
   overflow: hidden;
 }
