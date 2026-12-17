@@ -654,7 +654,7 @@ p:last-child {
     rgba(29, 59, 42, 0.82) 48%,
     rgba(29, 59, 42, 0.32) 78%,
     rgba(6, 37, 22, 0.12) 100%
-  ), url('../images/hero-luxury.jpg');
+  ), url('../images/gallery/fullhand-3.webp');
   background-size: cover;
   background-position: right center;
   background-attachment: fixed;
@@ -770,7 +770,7 @@ p:last-child {
     135deg,
     rgba(255, 242, 226, 0.96) 0%,
     rgba(250, 236, 218, 0.92) 100%
-  ), url('../images/hero-luxury.jpg');
+  ), url('../images/gallery/fullhand-3.webp');
   background-size: cover;
   background-position: center;
   color: var(--color-text-dark);
@@ -1741,7 +1741,7 @@ p:last-child {
     rgba(45, 22, 13, 0.96) 0%,
     rgba(74, 36, 20, 0.92) 50%,
     rgba(45, 22, 13, 0.97) 100%
-  ), url('../images/hero.jpg');
+  ), url('../images/gallery/fullhand-3.webp');
   background-size: cover;
   background-position: center;
   border-radius: var(--radius-xl);
