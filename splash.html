@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Splash Desktop — HennaByDua Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'mehndi-green': '#133627',
+        'mehndi-green-deep': '#0B2419',
+        'antique-gold': '#C49A4C',
+        'antique-gold-bright': '#D0A555',
+        'antique-gold-deep': '#8F6C25',
+        'ivory': '#FBF8F2',
+        'ivory-card': '#FFFDF9',
+        'ivory-hover': '#F3EDE0',
+        'light-primary': '#002014',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#133627',
+        'light-on-primary-container': '#C5EBD5',
+        'light-secondary': '#7B580E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD07D',
+        'light-on-secondary-container': '#271900',
+        'light-surface': '#FBF8F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EDE0',
+        'light-surface-container': '#E9F0E8',
+        'light-on-surface': '#171D19',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#727973',
+        'light-outline-variant': '#C1C8C2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#A9CFBA',
+        'dark-on-primary': '#143728',
+        'dark-primary-container': '#133627',
+        'dark-on-primary-container': '#C5EBD5',
+        'dark-secondary': '#EDC06D',
+        'dark-on-secondary': '#422D00',
+        'dark-secondary-container': '#6D4D00',
+        'dark-on-secondary-container': '#FFEED8',
+        'dark-surface': '#0E1511',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#171D19',
+        'dark-surface-container': '#1B211D',
+        'dark-on-surface': '#DDE4DD',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B928D',
+        'dark-outline-variant': '#414844',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes splashReveal {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes progressSweep {
+      from { transform: translateX(-100%); }
+      to { transform: translateX(0%); }
+    }
+
+    .splash-enter {
+      animation: splashReveal 0.65s cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+
+    .progress-fill {
+      animation: progressSweep 1.8s cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-mehndi-green text-ivory font-body antialiased">
+  <main class="min-h-[1024px] w-full grid grid-cols-1 lg:grid-cols-12 bg-mehndi-green text-ivory relative overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left 7 Columns: Brand Crest, Wordmark & Entry Action -->
+    <section class="lg:col-span-7 flex flex-col justify-between p-section relative overflow-hidden">
+      <!-- Subtle Gold-Foil Mandala Accent -->
+      <svg class="absolute -top-24 -left-24 w-72 h-72 text-antique-gold opacity-10 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"></circle>
+        <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1"></circle>
+        <path d="M100 18C112 52 148 88 182 100C148 112 112 148 100 182C88 148 52 112 18 100C52 88 88 52 100 18Z" stroke="currentColor" stroke-width="1"></path>
+      </svg>
+
+      <!-- Top Hallmark -->
+      <header class="flex items-center justify-between relative z-10">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-antique-gold-bright">
+          100% Organic Henna
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-primary-container">
+          Bespoke Bridal Craft
+        </span>
+      </header>
+
+      <!-- Center Lockup -->
+      <div class="flex flex-col items-start gap-gutter-lg max-w-xl my-auto py-section relative z-10 splash-enter">
+        <div class="w-24 h-24 rounded-full bg-mehndi-green-deep border border-antique-gold flex items-center justify-center shadow-lg">
+          <svg width="56" height="56" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="18" cy="18" r="15.5" stroke="#D0A555" stroke-width="0.9" stroke-dasharray="2 2"></circle>
+            <path d="M18 5C20.5 9.5 23 12 27.5 14.5C23 17 20.5 19.5 18 24C15.5 19.5 13 17 8.5 14.5C13 12 15.5 9.5 18 5Z" stroke="#FBF8F2" stroke-width="1.2" stroke-linejoin="round"></path>
+            <path d="M18 11.5C19.2 13.8 20.7 15.3 23 16.5C20.7 17.7 19.2 19.2 18 21.5C16.8 19.2 15.3 17.7 13 16.5C15.3 15.3 16.8 13.8 18 11.5Z" fill="#D0A555" fill-opacity="0.32" stroke="#D0A555" stroke-width="1"></path>
+            <circle cx="18" cy="16.5" r="1.8" fill="#FBF8F2"></circle>
+            <path d="M11 26.5C13.2 28.2 15.5 29 18 29C20.5 29 22.8 28.2 25 26.5" stroke="#D0A555" stroke-width="1.2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-ivory">HennaByDua</h1>
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-antique-gold-bright">Mehndi Atelier</span>
+        </div>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-prose text-pretty">
+          Heirloom bridal and festive henna artistry hand-mixed fresh from organic Sojat leaves for weddings, sangeet nights, and intimate celebrations.
+        </p>
+
+        <div class="flex items-center gap-gutter-lg pt-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="window.location.href='index.html'" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-antique-gold text-mehndi-green-deep hover:bg-antique-gold-bright transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Enter Atelier</span>
+          </button>
+
+          <div class="w-36 h-1 rounded-full bg-mehndi-green-deep overflow-hidden" aria-hidden="true">
+            <div class="w-full h-full rounded-full bg-antique-gold-bright progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Subtle Attribution -->
+      <footer class="flex items-center justify-between border-t border-antique-gold/25 pt-gutter-md relative z-10">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+          Private Bridal Sessions &amp; Custom Consultations
+        </span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-antique-gold-bright">
+          Atelier Edition
+        </span>
+      </footer>
+    </section>
+
+    <!-- Right 5 Columns: Framed Editorial Bridal Showcase -->
+    <aside class="lg:col-span-5 bg-mehndi-green-deep p-gutter-xl flex items-center justify-center relative">
+      <div class="w-full max-w-md rounded-xl border border-antique-gold/60 bg-mehndi-green p-gutter-md shadow-xl flex flex-col gap-gutter-md">
+        <div class="w-full aspect-[3/4] rounded-lg overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBc2EIJlfMe2CyRSkULDnIC8eBTc1lOTqVBpoJZSM_LNucaI4iQaMWn_5LjDpHoZTAU2c0m1TnOZ3ApDjIYhOzstkjP9ADYGWKsvhcO4dgETylfH-kNIdI9mcJla91OHDuS1Pvk45_X3S-kx0plDg0iExbsCCQKnX6c9z2QL8XNxDtMfeYEwkPEYok4X4KhKl9Z9Cb56cUbRD_YMpryFYGaEPyMK6T7asd1lwBW3NC2zg1CM3WXpSVbzoDRxOQang" alt="Bridal mehndi artistry over deep emerald velvet with antique gold embroidery" class="w-full h-full object-cover">
+        </div>
+        <div class="flex items-center justify-between px-gutter-xs pb-gutter-xs">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-ivory">
+            Emerald Velvet Heirloom
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-antique-gold-bright">
+            Bridal
+          </span>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+
+</body></html>
