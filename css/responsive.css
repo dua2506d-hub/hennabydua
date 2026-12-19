@@ -10,11 +10,15 @@
   }
 
   .nav-menu {
-    gap: 16px;
+    gap: 18px;
   }
 
   .nav-link {
-    font-size: 0.88rem;
+    font-size: 0.86rem;
+  }
+
+  .nav-actions {
+    gap: 12px;
   }
 
   .packages-grid {
@@ -104,10 +108,14 @@
     font-size: 0.85rem;
   }
 
+  .nav-wrapper {
+    justify-content: flex-end;
+  }
+
   /* Hero Section */
   .hero-section {
     min-height: auto;
-    padding-top: 130px;
+    padding-top: 165px;
     padding-bottom: 70px;
     background-attachment: scroll;
     background-image: linear-gradient(
@@ -241,17 +249,45 @@
   }
 
   /* Brand Header */
+  .top-bar {
+    padding: 8px 0;
+  }
+
+  .brand-link {
+    gap: 10px;
+  }
+
   .brand-logo-img {
-    width: 44px;
-    height: 44px;
+    width: 42px;
+    height: 42px;
   }
 
   .brand-title {
-    font-size: 1.35rem;
+    font-size: 1.3rem;
   }
 
   .brand-subtitle {
-    font-size: 0.62rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+  }
+
+  .top-whatsapp {
+    gap: 8px;
+    padding: 4px 14px 4px 5px;
+  }
+
+  .top-whatsapp-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+
+  .top-whatsapp-number {
+    font-size: 0.88rem;
+  }
+
+  .page-hero {
+    padding-top: 160px;
   }
 
   /* Hero Section */
@@ -372,5 +408,22 @@
   .comparison-table td {
     padding: 10px 12px;
     font-size: 0.82rem;
+  }
+
+  .top-bar-inner {
+    gap: 10px;
+  }
+
+  .top-whatsapp-label {
+    display: none;
+  }
+
+  .brand-title {
+    font-size: 1.15rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.55rem;
+    letter-spacing: 0.1em;
   }
 }

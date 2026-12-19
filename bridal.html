@@ -22,60 +22,77 @@
 <body>
 
   <!-- ==========================================================================
-       TOP NAVIGATION
+       TWO-LEVEL NAVIGATION
+       Level 1: Branding & WhatsApp Contact | Level 2: Website Navigation
        ========================================================================== -->
   <header class="site-header">
-    <div class="container nav-wrapper">
-      <a href="index.html" class="brand-link" aria-label="HennaByDua Home">
-        <img src="images/logo.png" alt="HennaByDua Logo" class="brand-logo-img">
-        <div class="brand-text">
-          <span class="brand-title">HennaByDua</span>
-          <span class="brand-subtitle">Mehndi Atelier</span>
-        </div>
-      </a>
-
-      <nav class="nav-menu" id="primaryNav" aria-label="Main Navigation">
-        <div class="nav-item">
-          <a href="index.html" class="nav-link">Home</a>
-        </div>
-        <div class="nav-item">
-          <a href="about.html" class="nav-link">About</a>
-        </div>
-        <div class="nav-item">
-          <a href="services.html" class="nav-link dropdown-trigger" aria-haspopup="true">
-            Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
-          </a>
-          <div class="dropdown-menu">
-            <a href="services.html#bridal" class="dropdown-link"><i class="fa-solid fa-crown"></i> Bridal Mehndi</a>
-            <a href="services.html#arabic" class="dropdown-link"><i class="fa-solid fa-feather-pointed"></i> Arabic Mehndi</a>
-            <a href="services.html#traditional" class="dropdown-link"><i class="fa-solid fa-gem"></i> Traditional Mehndi</a>
-            <a href="services.html#indo-arabic" class="dropdown-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Indo-Arabic Mehndi</a>
-            <a href="services.html#minimal" class="dropdown-link"><i class="fa-solid fa-circle-dot"></i> Minimal Mehndi</a>
-            <a href="services.html#party" class="dropdown-link"><i class="fa-solid fa-champagne-glasses"></i> Party & Festival</a>
+    <!-- First Navbar: Branding & Contact -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <a href="index.html" class="brand-link" aria-label="HennaByDua Home">
+          <img src="images/logo.png" alt="HennaByDua Luxury Mehndi Artist Logo" class="brand-logo-img">
+          <div class="brand-text">
+            <span class="brand-title">HennaByDua</span>
+            <span class="brand-subtitle">Mehndi Atelier</span>
           </div>
-        </div>
-        <div class="nav-item">
-          <a href="gallery.html" class="nav-link">Gallery</a>
-        </div>
-        <div class="nav-item">
-          <a href="bridal.html" class="nav-link active">Bridal Mehndi</a>
-        </div>
-        <div class="nav-item">
-          <a href="feedback.html" class="nav-link">Customer Feedback</a>
-        </div>
-        <div class="nav-item">
-          <a href="contact.html" class="nav-link">Contact</a>
-        </div>
+        </a>
+        <a href="https://wa.me/923122899617" target="_blank" rel="noopener noreferrer" class="top-whatsapp" aria-label="Chat on WhatsApp at 0312-2899617">
+          <span class="top-whatsapp-icon"><i class="fa-brands fa-whatsapp"></i></span>
+          <span class="top-whatsapp-text">
+            <span class="top-whatsapp-label">WhatsApp</span>
+            <span class="top-whatsapp-number">0312-2899617</span>
+          </span>
+        </a>
+      </div>
+    </div>
 
-      </nav>
+    <!-- Second Navbar: Website Navigation -->
+    <div class="main-nav">
+      <div class="container nav-wrapper">
+        <!-- Desktop Nav & Mobile Drawer Menu -->
+        <nav class="nav-menu" id="primaryNav" aria-label="Main Navigation">
+          <div class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </div>
+          <div class="nav-item">
+            <a href="about.html" class="nav-link">About</a>
+          </div>
+          <div class="nav-item">
+            <a href="services.html" class="nav-link dropdown-trigger" aria-haspopup="true">
+              Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="services.html#bridal" class="dropdown-link"><i class="fa-solid fa-crown"></i> Bridal Mehndi</a>
+              <a href="services.html#arabic" class="dropdown-link"><i class="fa-solid fa-feather-pointed"></i> Arabic Mehndi</a>
+              <a href="services.html#traditional" class="dropdown-link"><i class="fa-solid fa-gem"></i> Traditional Mehndi</a>
+              <a href="services.html#indo-arabic" class="dropdown-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Indo-Arabic Mehndi</a>
+              <a href="services.html#minimal" class="dropdown-link"><i class="fa-solid fa-circle-dot"></i> Minimal Mehndi</a>
+              <a href="services.html#party" class="dropdown-link"><i class="fa-solid fa-champagne-glasses"></i> Party & Festival</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href="gallery.html" class="nav-link">Gallery</a>
+          </div>
+          <div class="nav-item">
+            <a href="bridal.html" class="nav-link active">Bridal Mehndi</a>
+          </div>
+          <div class="nav-item">
+            <a href="feedback.html" class="nav-link">Customer Feedback</a>
+          </div>
+          <div class="nav-item">
+            <a href="contact.html" class="nav-link">Contact</a>
+          </div>
+        </nav>
 
-      <div class="nav-actions">
-        <a href="contact.html#bookingForm" class="btn btn-primary btn-sm">Book Appointment</a>
-        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <!-- Header Action Buttons -->
+        <div class="nav-actions">
+          <a href="contact.html#bookingForm" class="btn btn-primary btn-sm">Book Appointment</a>
+          <button class="mobile-toggle" aria-label="Toggle Navigation Menu" aria-controls="primaryNav">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </div>
   </header>

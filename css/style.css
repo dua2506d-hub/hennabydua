@@ -64,7 +64,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 130px;
 }
 
 body {
@@ -408,32 +408,101 @@ p:last-child {
   align-items: center;
 }
 
-/* --- NAVIGATION / HEADER --- */
+/* --- NAVIGATION / HEADER (TWO-LEVEL) --- */
 .site-header {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
-  transition: background-color 0.4s ease, box-shadow 0.4s ease, padding 0.4s ease;
-  padding: 12px 0;
-  background: rgba(255, 245, 232, 0.94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--color-border);
+  transition: box-shadow 0.4s ease;
+  box-shadow: 0 4px 22px rgba(45, 22, 13, 0.06);
 }
 
 .site-header.scrolled {
-  padding: 8px 0;
+  box-shadow: 0 8px 32px rgba(45, 22, 13, 0.14);
+}
+
+/* First Navbar: Branding & WhatsApp Contact */
+.top-bar {
+  background: linear-gradient(135deg, #FFF9F1 0%, #FFF2E2 100%);
+  border-bottom: 1px solid var(--color-border);
+  padding: 10px 0;
+}
+
+.top-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.top-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 18px 6px 8px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  box-shadow: 0 2px 12px rgba(184, 134, 70, 0.12);
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.top-whatsapp:hover {
+  border-color: var(--color-antique-gold);
+  box-shadow: 0 6px 20px rgba(184, 134, 70, 0.26);
+  transform: translateY(-1px);
+}
+
+.top-whatsapp-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: rgba(37, 211, 102, 0.12);
+  color: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.top-whatsapp-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.top-whatsapp-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-antique-gold);
+}
+
+.top-whatsapp-number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Second Navbar: Website Navigation */
+.main-nav {
   background: rgba(255, 245, 232, 0.98);
-  box-shadow: 0 6px 26px rgba(45, 22, 13, 0.08);
-  border-bottom: 1px solid rgba(184, 134, 70, 0.35);
+  border-bottom: 1px solid var(--color-border);
+  padding: 4px 0;
 }
 
 .nav-wrapper {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 18px;
 }
 
 /* Brand Logo */
@@ -483,7 +552,7 @@ p:last-child {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 26px;
 }
 
 .nav-item {
@@ -494,11 +563,12 @@ p:last-child {
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--color-text-dark);
-  padding: 8px 0;
+  padding: 11px 0;
   display: flex;
   align-items: center;
   gap: 6px;
   position: relative;
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -650,7 +720,7 @@ p:last-child {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding-top: 130px;
+  padding-top: 170px;
   padding-bottom: 80px;
   background-color: var(--color-dark-brown);
   background-image: linear-gradient(
@@ -768,7 +838,7 @@ p:last-child {
 
 /* --- BREADCRUMB & INNER HERO --- */
 .page-hero {
-  padding-top: 142px;
+  padding-top: 175px;
   padding-bottom: 72px;
   background-color: var(--color-beige-light);
   background-image: linear-gradient(
