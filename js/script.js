@@ -340,11 +340,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (bookingForm) {
     const fullNameInput = document.getElementById('fullName');
     const phoneInput = document.getElementById('phone');
-    const emailInput = document.getElementById('email');
     const eventDateInput = document.getElementById('eventDate');
     const eventTypeInput = document.getElementById('eventType');
     const mehndiServiceInput = document.getElementById('mehndiService');
-    const locationInput = document.getElementById('location');
     const messageInput = document.getElementById('message');
     const termsCheckbox = document.getElementById('termsCheck');
 
@@ -369,18 +367,6 @@ document.addEventListener('DOMContentLoaded', () => {
           setFieldError(phoneInput, 'Please enter a valid phone number (at least 7 digits).');
         } else {
           clearFieldError(phoneInput);
-        }
-      });
-    }
-
-    if (emailInput) {
-      emailInput.addEventListener('blur', () => {
-        if (!emailInput.value.trim()) {
-          setFieldError(emailInput, 'Please enter your email address.');
-        } else if (!validateEmail(emailInput.value.trim())) {
-          setFieldError(emailInput, 'Please enter a valid email address.');
-        } else {
-          clearFieldError(emailInput);
         }
       });
     }
@@ -422,13 +408,6 @@ document.addEventListener('DOMContentLoaded', () => {
         isValid = false;
       } else {
         clearFieldError(phoneInput);
-      }
-
-      if (!emailInput.value.trim() || !validateEmail(emailInput.value.trim())) {
-        setFieldError(emailInput, 'Please enter a valid email address.');
-        isValid = false;
-      } else {
-        clearFieldError(emailInput);
       }
 
       if (!eventDateInput.value) {
@@ -494,7 +473,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const eventDate = document.getElementById('eventDate')?.value || '';
     const eventType = document.getElementById('eventType')?.value || '';
     const mehndiService = document.getElementById('mehndiService')?.value || '';
-    const location = document.getElementById('location')?.value.trim() || '';
     const message = document.getElementById('message')?.value.trim() || '';
 
     let text = 'Hello HennaByDua! ✨ I would like to inquire about booking an appointment.';
@@ -504,13 +482,12 @@ document.addEventListener('DOMContentLoaded', () => {
     if (eventDate) text += `\n*Event Date:* ${eventDate}`;
     if (eventType) text += `\n*Event Type:* ${eventType}`;
     if (mehndiService) text += `\n*Service Requested:* ${mehndiService}`;
-    if (location) text += `\n*Location:* ${location}`;
     if (message) text += `\n*Notes/Details:* ${message}`;
 
     text += '\n\nPlease let me know your availability and booking process. Thank you!';
 
-    // Placeholder editable phone number for HennaByDua
-    const whatsappNumber = '12345678900';
+    // WhatsApp contact number for HennaByDua
+    const whatsappNumber = '923122899617';
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
 
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
