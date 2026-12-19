@@ -64,7 +64,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
-  scroll-padding-top: 130px;
+  scroll-padding-top: 96px;
 }
 
 body {
@@ -423,19 +423,20 @@ p:last-child {
   box-shadow: 0 8px 30px rgba(19, 54, 39, 0.14);
 }
 
-/* First Navbar: Branding & WhatsApp Contact */
+/* Single-Row Navbar: Brand | Centered Navigation | Action Icons */
 .top-bar {
   background: #FBF8F2;
   border-top: 3px solid #133627;
   border-bottom: 1px solid rgba(196, 154, 76, 0.28);
-  padding: 10px 0;
+  padding: 0;
 }
 
-.top-bar-inner {
-  display: flex;
+.header-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
+  height: 78px;
 }
 
 .top-actions {
@@ -563,6 +564,7 @@ p:last-child {
 .nav-menu {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
 }
 
@@ -571,13 +573,13 @@ p:last-child {
 }
 
 .nav-link {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #FFFDF7;
-  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #4A5D53;
+  padding: 8px 13px;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   position: relative;
   white-space: nowrap;
   letter-spacing: 0.01em;
@@ -586,38 +588,41 @@ p:last-child {
 }
 
 .nav-link:hover {
-  color: #D0A555;
-  background-color: rgba(255, 253, 247, 0.08);
+  color: #133627;
+  background-color: #F3EDE0;
 }
 
 .nav-link.active {
-  color: #FFFDF7;
-  font-weight: 700;
+  color: #133627;
+  font-weight: 600;
 }
 
 .nav-link::after {
   content: '';
   position: absolute;
-  left: 14px;
-  right: 14px;
+  left: 16px;
+  right: 16px;
   bottom: 2px;
   height: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, #C6A15B, #D0A555);
+  background: linear-gradient(90deg, #C49A4C, #D0A555);
   transform: scaleX(0);
   transform-origin: center;
   transition: transform 0.25s ease;
 }
 
-.nav-link:hover::after,
 .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.nav-link:hover::after {
   transform: scaleX(1);
 }
 
 .nav-link .dropdown-arrow {
   font-size: 0.65rem;
   transition: transform 0.3s ease;
-  color: #C6A15B;
+  color: #967127;
 }
 
 .nav-item:hover .dropdown-arrow {
@@ -681,12 +686,9 @@ p:last-child {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   flex-shrink: 0;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  justify-self: end;
 }
 
 .nav-actions .btn {
@@ -709,7 +711,7 @@ p:last-child {
 .mobile-toggle span {
   width: 100%;
   height: 2px;
-  background: var(--color-light-gold);
+  background: #133627;
   border-radius: 2px;
   transition: var(--transition);
 }
@@ -747,7 +749,7 @@ p:last-child {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding-top: 170px;
+  padding-top: 132px;
   padding-bottom: 80px;
   background-color: var(--color-dark-brown);
   background-image: linear-gradient(
@@ -865,7 +867,7 @@ p:last-child {
 
 /* --- BREADCRUMB & INNER HERO --- */
 .page-hero {
-  padding-top: 175px;
+  padding-top: 140px;
   padding-bottom: 72px;
   background-color: var(--color-beige-light);
   background-image: linear-gradient(
