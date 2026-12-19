@@ -65,7 +65,7 @@ colors:
 
 ## Typography
 
-**Cormorant Garamond** brings calligraphic, editorial grace to display titles and section headings, echoing the organic curves of bridal mehndi. **PT Sans** provides crisp, highly legible humanist proportions for body copy, navigation, form labels, and service metadata. **Source Code Pro** is reserved for tabular dates, pricing figures, and course durations.
+**Cormorant Garamond** brings calligraphic, editorial grace to display titles and section headings, echoing the organic curves of bridal mehndi. **PT Sans** provides crisp, highly legible humanist proportions for body copy, navigation, form labels, and service metadata. **Source Code Pro** is reserved for tabular dates, figures, and course durations.
 
 ```yaml
 typography:
@@ -233,7 +233,7 @@ motion:
 - **Capitalisation:** Title Case for editorial display headings and navigation items; Sentence case for body copy, form labels, and descriptions.
 - **Terminology:** Consistently use "Mehndi" and "Henna" naturally ("Bridal Mehndi", "Organic Henna", "Atelier", "Consultation").
 - **Action Labels:** Specific, conversion-focused verb phrases ("Book Appointment", "Explore Gallery", "Reserve Bridal Date", "Enroll in Course", "Chat on WhatsApp").
-- **Numbers & Dates:** Tabular figures for pricing, hours, and dates (e.g., `24–48 hrs stain`, `6 Weeks`, `$450+`).
+- **Numbers & Dates:** Tabular figures for hours and dates (e.g., `24–48 hrs stain`, `6 Weeks`, `4–6 hrs`).
 
 ## Components
 

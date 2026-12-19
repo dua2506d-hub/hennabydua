@@ -1108,10 +1108,17 @@ p:last-child {
   border-top: 1px solid var(--color-border-light);
 }
 
-.service-price-hint {
+.service-detail-hint {
   font-size: 0.82rem;
   color: var(--color-antique-gold);
   font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: var(--transition-fast);
+}
+
+.service-detail-hint:hover {
+  color: var(--color-chocolate);
 }
 
 /* Service Detail Deep-Dive (Services Page) */
@@ -1477,169 +1484,6 @@ p:last-child {
 
 .lightbox-next {
   right: -70px;
-}
-
-/* --- PACKAGES & PRICING --- */
-.packages-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-  align-items: stretch;
-}
-
-.package-card {
-  background: var(--color-white);
-  border-radius: var(--radius-xl);
-  padding: 40px 32px;
-  box-shadow: var(--shadow-sm);
-  border: 1.5px solid var(--color-border-light);
-  transition: var(--transition);
-  display: flex;
-  flex-direction: column;
-  position: relative;
-}
-
-.package-card:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-lg);
-  border-color: var(--color-antique-gold);
-}
-
-.package-card.featured {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFF9F2 100%);
-  border-color: var(--color-antique-gold);
-  box-shadow: var(--shadow-md);
-  transform: scale(1.03);
-}
-
-.package-card.featured:hover {
-  transform: scale(1.03) translateY(-8px);
-}
-
-.package-ribbon {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(135deg, #B88646 0%, #D6AD70 100%);
-  color: var(--color-white);
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  padding: 5px 20px;
-  border-radius: var(--radius-full);
-  box-shadow: var(--shadow-gold);
-}
-
-.package-header {
-  text-align: center;
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--color-border-light);
-  margin-bottom: 24px;
-}
-
-.package-name {
-  font-size: 1.6rem;
-  margin-bottom: 8px;
-}
-
-.package-tagline {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
-}
-
-.package-price-wrap {
-  margin: 18px 0 10px;
-}
-
-.package-price {
-  font-family: var(--font-heading);
-  font-size: 2.8rem;
-  font-weight: 700;
-  color: var(--color-chocolate);
-  line-height: 1;
-}
-
-.package-price-note {
-  font-size: 0.78rem;
-  color: var(--color-text-muted);
-}
-
-.package-features {
-  margin-bottom: 32px;
-  flex-grow: 1;
-}
-
-.package-features li {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  font-size: 0.9rem;
-  margin-bottom: 12px;
-  color: var(--color-text-body);
-}
-
-.package-features li i {
-  color: var(--color-antique-gold);
-  font-size: 0.85rem;
-  margin-top: 5px;
-}
-
-.package-features li.disabled {
-  opacity: 0.45;
-  text-decoration: line-through;
-}
-
-.package-features li.disabled i {
-  color: #bbb;
-}
-
-/* Comparison Table */
-.comparison-table-wrapper {
-  overflow-x: auto;
-  background: var(--color-white);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-  border: 1px solid var(--color-border-light);
-  padding: 24px;
-  margin-top: 50px;
-}
-
-.comparison-table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-}
-
-.comparison-table th,
-.comparison-table td {
-  padding: 16px 20px;
-  border-bottom: 1px solid var(--color-border-light);
-  font-size: 0.92rem;
-}
-
-.comparison-table th {
-  font-family: var(--font-heading);
-  font-size: 1.25rem;
-  color: var(--color-chocolate);
-  background: var(--color-gold-pale);
-}
-
-.comparison-table th:first-child {
-  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
-}
-
-.comparison-table th:last-child {
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-}
-
-.comparison-table td i.fa-check {
-  color: #25D366;
-}
-
-.comparison-table td i.fa-times {
-  color: #c98888;
 }
 
 /* --- BRIDAL SHOWCASE SECTION --- */

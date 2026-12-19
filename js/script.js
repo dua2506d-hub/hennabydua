@@ -273,27 +273,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const submissionModal = document.getElementById('submissionModal');
   const closeSubmissionBtn = document.getElementById('closeSubmissionBtn');
 
-  // Pre-fill service/package from URL params
+  // Pre-fill service from URL params
   function handleUrlParams() {
     const urlParams = new URLSearchParams(window.location.search);
     const serviceParam = urlParams.get('service');
-    const packageParam = urlParams.get('package');
 
     const serviceSelect = document.getElementById('mehndiService');
-    if (serviceSelect) {
-      if (serviceParam) {
-        for (let i = 0; i < serviceSelect.options.length; i++) {
-          if (serviceSelect.options[i].value.toLowerCase().includes(serviceParam.toLowerCase())) {
-            serviceSelect.selectedIndex = i;
-            break;
-          }
-        }
-      } else if (packageParam) {
-        for (let i = 0; i < serviceSelect.options.length; i++) {
-          if (serviceSelect.options[i].value.toLowerCase().includes(packageParam.toLowerCase())) {
-            serviceSelect.selectedIndex = i;
-            break;
-          }
+    if (serviceSelect && serviceParam) {
+      for (let i = 0; i < serviceSelect.options.length; i++) {
+        if (serviceSelect.options[i].value.toLowerCase().includes(serviceParam.toLowerCase())) {
+          serviceSelect.selectedIndex = i;
+          break;
         }
       }
     }
@@ -384,7 +374,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (mehndiServiceInput) {
       mehndiServiceInput.addEventListener('change', () => {
         if (!mehndiServiceInput.value) {
-          setFieldError(mehndiServiceInput, 'Please select a mehndi service or package.');
+          setFieldError(mehndiServiceInput, 'Please select a mehndi service.');
         } else {
           clearFieldError(mehndiServiceInput);
         }
@@ -418,7 +408,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (!mehndiServiceInput.value) {
-        setFieldError(mehndiServiceInput, 'Please select a mehndi service or package.');
+        setFieldError(mehndiServiceInput, 'Please select a mehndi service.');
         isValid = false;
       } else {
         clearFieldError(mehndiServiceInput);

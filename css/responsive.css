@@ -21,10 +21,6 @@
     gap: 12px;
   }
 
-  .packages-grid {
-    gap: 20px;
-  }
-
   .why-choose-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -177,20 +173,6 @@
   .bridal-hero-grid {
     grid-template-columns: 1fr;
     gap: 40px;
-  }
-
-  /* Packages Grid */
-  .packages-grid {
-    grid-template-columns: 1fr;
-    max-width: 500px;
-    margin: 0 auto;
-  }
-
-  .package-card.featured {
-    transform: none;
-  }
-  .package-card.featured:hover {
-    transform: translateY(-8px);
   }
 
   /* Testimonials Grid */
@@ -402,12 +384,6 @@
     bottom: auto;
     margin-top: 16px;
     max-width: 100%;
-  }
-
-  .comparison-table th,
-  .comparison-table td {
-    padding: 10px 12px;
-    font-size: 0.82rem;
   }
 
   .top-bar-inner {
