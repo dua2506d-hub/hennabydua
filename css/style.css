@@ -437,72 +437,69 @@ p:last-child {
   gap: 20px;
 }
 
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
 .top-whatsapp {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  background: var(--color-chocolate);
+  border: 1.5px solid var(--color-antique-gold);
+  color: #25D366;
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 6px 18px 6px 8px;
-  background: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-full);
-  box-shadow: 0 2px 12px rgba(184, 134, 70, 0.12);
+  justify-content: center;
+  font-size: 1.25rem;
+  box-shadow: 0 2px 12px rgba(6, 37, 22, 0.18);
   transition: var(--transition);
   flex-shrink: 0;
 }
 
 .top-whatsapp:hover {
-  border-color: var(--color-antique-gold);
-  box-shadow: 0 6px 20px rgba(184, 134, 70, 0.26);
-  transform: translateY(-1px);
+  background: var(--color-antique-gold);
+  color: var(--color-chocolate);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(184, 134, 70, 0.3);
 }
 
-.top-whatsapp-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-full);
-  background: rgba(37, 211, 102, 0.12);
-  color: #25D366;
-  display: flex;
+.top-book-btn {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  font-size: 1.15rem;
-  flex-shrink: 0;
-}
-
-.top-whatsapp-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.top-whatsapp-label {
-  font-size: 0.6rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--color-antique-gold);
-}
-
-.top-whatsapp-number {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--color-text-dark);
-  letter-spacing: 0.02em;
+  gap: 8px;
   white-space: nowrap;
+}
+
+.top-book-btn i {
+  font-size: 0.9rem;
 }
 
 /* Second Navbar: Website Navigation */
 .main-nav {
-  background: rgba(255, 245, 232, 0.98);
-  border-bottom: 1px solid var(--color-border);
+  background: linear-gradient(90deg, #041B10 0%, var(--color-chocolate) 50%, #041B10 100%);
+  border-bottom: 1px solid rgba(197, 150, 59, 0.45);
   padding: 4px 0;
+  box-shadow: inset 0 1px 0 rgba(255, 238, 216, 0.06);
 }
 
 .nav-wrapper {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 18px;
+}
+
+.main-nav .nav-wrapper {
+  position: relative;
+}
+
+.main-nav .nav-menu {
+  flex: 1;
+  justify-content: center;
 }
 
 /* Brand Logo */
@@ -562,7 +559,7 @@ p:last-child {
 .nav-link {
   font-size: 0.95rem;
   font-weight: 700;
-  color: var(--color-text-dark);
+  color: var(--color-cream);
   padding: 11px 0;
   display: flex;
   align-items: center;
@@ -585,7 +582,7 @@ p:last-child {
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--color-antique-gold);
+  color: var(--color-light-gold);
 }
 
 .nav-link:hover::after,
@@ -660,6 +657,10 @@ p:last-child {
   align-items: center;
   gap: 16px;
   flex-shrink: 0;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .nav-actions .btn {
@@ -682,7 +683,7 @@ p:last-child {
 .mobile-toggle span {
   width: 100%;
   height: 2px;
-  background: var(--color-chocolate);
+  background: var(--color-light-gold);
   border-radius: 2px;
   transition: var(--transition);
 }
