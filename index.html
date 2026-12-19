@@ -18,8 +18,35 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Splash screen session check (runs before paint to avoid flash) -->
+  <script>
+    try { if (sessionStorage.getItem('hennabyduaSplashSeen')) document.documentElement.classList.add('splash-seen'); } catch (e) {}
+  </script>
 </head>
 <body>
+
+  <!-- ==========================================================================
+       SPLASH SCREEN
+       ========================================================================== -->
+  <div class="splash-screen" id="splashScreen" role="presentation" aria-hidden="true">
+    <div class="splash-mandala splash-mandala-one"></div>
+    <div class="splash-mandala splash-mandala-two"></div>
+    <div class="splash-content">
+      <div class="splash-logo-ring">
+        <img src="images/logo.png" alt="HennaByDua Logo" class="splash-logo">
+      </div>
+      <h1 class="splash-brand">HennaByDua</h1>
+      <span class="splash-subtitle">Mehndi Atelier</span>
+      <div class="splash-divider">
+        <span class="splash-line"></span>
+        <svg class="splash-lotus" viewBox="0 0 24 24" width="28" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C12.8 5.2 15.6 7.6 18 8.4C16.8 9.8 15.1 11.2 12 12C8.9 11.2 7.2 9.8 6 8.4C8.4 7.6 11.2 5.2 12 2ZM12 13C15.5 13 18.5 11.5 21 9C21 13 18 17 12 19C6 17 3 13 3 9C5.5 11.5 8.5 13 12 13ZM12 20C15 20 18 19 20 18C18 21 15 22 12 22C9 22 6 21 4 18C6 19 9 20 12 20Z"/>
+        </svg>
+        <span class="splash-line splash-line-right"></span>
+      </div>
+    </div>
+  </div>
 
   <!-- ==========================================================================
        TWO-LEVEL NAVIGATION

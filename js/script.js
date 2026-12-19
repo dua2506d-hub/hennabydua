@@ -7,6 +7,29 @@ document.addEventListener('DOMContentLoaded', () => {
   'use strict';
 
   /* ==========================================================================
+     0. SPLASH SCREEN
+     ========================================================================== */
+  const splashScreen = document.getElementById('splashScreen');
+  if (splashScreen && !document.documentElement.classList.contains('splash-seen')) {
+    try { sessionStorage.setItem('hennabyduaSplashSeen', '1'); } catch (e) {}
+    document.body.classList.add('splash-lock');
+
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const splashTimer = reduceMotion ? 600 : 2500;
+    const splashFade = reduceMotion ? 200 : 750;
+
+    setTimeout(() => {
+      splashScreen.classList.add('splash-hide');
+      document.body.classList.remove('splash-lock');
+      setTimeout(() => {
+        if (splashScreen.parentNode) {
+          splashScreen.parentNode.removeChild(splashScreen);
+        }
+      }, splashFade + 50);
+    }, splashTimer);
+  }
+
+  /* ==========================================================================
      1. STICKY NAVBAR & SCROLL DETECTOR
      ========================================================================== */
   const header = document.querySelector('.site-header');

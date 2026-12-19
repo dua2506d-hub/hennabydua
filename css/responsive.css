@@ -434,3 +434,62 @@
     font-size: 0.78rem;
   }
 }
+
+
+/* --- SPLASH SCREEN RESPONSIVE --- */
+@media (max-width: 767px) {
+  .splash-screen::after {
+    inset: 10px;
+    border-radius: 12px;
+  }
+
+  .splash-mandala-one {
+    width: 380px;
+    height: 380px;
+    top: -130px;
+    right: -130px;
+  }
+
+  .splash-mandala-two {
+    width: 320px;
+    height: 320px;
+    bottom: -110px;
+    left: -110px;
+  }
+
+  .splash-logo-ring {
+    width: 108px;
+    height: 108px;
+  }
+
+  .splash-logo {
+    width: 84px;
+    height: 84px;
+  }
+
+  .splash-brand {
+    margin-top: 22px;
+  }
+
+  .splash-subtitle {
+    font-size: 0.72rem;
+    letter-spacing: 0.32em;
+    padding-left: 0.32em;
+  }
+}
+
+@media (max-width: 480px) {
+  .splash-logo-ring {
+    width: 96px;
+    height: 96px;
+  }
+
+  .splash-logo {
+    width: 74px;
+    height: 74px;
+  }
+
+  .splash-brand {
+    font-size: 2.2rem;
+  }
+}
