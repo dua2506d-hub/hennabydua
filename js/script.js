@@ -18,7 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const splashTimer = reduceMotion ? 1200 : 6200;
     const splashFade = reduceMotion ? 250 : 900;
 
-    setTimeout(() => {
+    const dismissSplash = () => {
+      if (splashScreen.classList.contains('splash-hide')) return;
       splashScreen.classList.add('splash-hide');
       document.body.classList.remove('splash-lock');
       setTimeout(() => {
@@ -26,7 +27,17 @@ document.addEventListener('DOMContentLoaded', () => {
           splashScreen.parentNode.removeChild(splashScreen);
         }
       }, splashFade + 50);
-    }, splashTimer);
+    };
+
+    const autoDismissId = setTimeout(dismissSplash, splashTimer);
+
+    const enterAtelierBtn = document.getElementById('enterAtelierBtn');
+    if (enterAtelierBtn) {
+      enterAtelierBtn.addEventListener('click', () => {
+        clearTimeout(autoDismissId);
+        dismissSplash();
+      });
+    }
   }
 
   /* ==========================================================================
