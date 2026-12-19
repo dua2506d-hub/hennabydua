@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.add('splash-lock');
 
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const splashTimer = reduceMotion ? 600 : 2500;
-    const splashFade = reduceMotion ? 200 : 750;
+    const splashTimer = reduceMotion ? 1200 : 6200;
+    const splashFade = reduceMotion ? 250 : 900;
 
     setTimeout(() => {
       splashScreen.classList.add('splash-hide');
