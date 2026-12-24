@@ -10,33 +10,61 @@ document.addEventListener('DOMContentLoaded', () => {
      0. SPLASH SCREEN
      ========================================================================== */
   const splashScreen = document.getElementById('splashScreen');
-  if (splashScreen && !document.documentElement.classList.contains('splash-seen')) {
-    try { sessionStorage.setItem('hennabyduaSplashSeen', '1'); } catch (e) {}
-    document.body.classList.add('splash-lock');
+  if (splashScreen) {
+    const docEl = document.documentElement;
 
-    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const splashTimer = reduceMotion ? 1200 : 6200;
-    const splashFade = reduceMotion ? 250 : 900;
-
-    const dismissSplash = () => {
-      if (splashScreen.classList.contains('splash-hide')) return;
-      splashScreen.classList.add('splash-hide');
+    // Already seen in this session: remove the splash at once so it never blocks the page
+    if (docEl.classList.contains('splash-seen')) {
+      if (splashScreen.parentNode) {
+        splashScreen.parentNode.removeChild(splashScreen);
+      }
       document.body.classList.remove('splash-lock');
-      setTimeout(() => {
-        if (splashScreen.parentNode) {
-          splashScreen.parentNode.removeChild(splashScreen);
-        }
-      }, splashFade + 50);
-    };
+      docEl.classList.remove('splash-lock');
+    } else {
+      try { sessionStorage.setItem('hennabyduaSplashSeen', '1'); } catch (e) {}
+      document.body.classList.add('splash-lock');
+      docEl.classList.add('splash-lock');
 
-    const autoDismissId = setTimeout(dismissSplash, splashTimer);
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const splashTimer = reduceMotion ? 1200 : 6200;
+      const splashFade = reduceMotion ? 250 : 900;
+      let splashDismissed = false;
 
-    const enterAtelierBtn = document.getElementById('enterAtelierBtn');
-    if (enterAtelierBtn) {
-      enterAtelierBtn.addEventListener('click', () => {
+      const unlockPage = () => {
+        document.body.classList.remove('splash-lock');
+        docEl.classList.remove('splash-lock');
+      };
+
+      const dismissSplash = () => {
+        if (splashDismissed) return;
+        splashDismissed = true;
         clearTimeout(autoDismissId);
-        dismissSplash();
+        splashScreen.classList.add('splash-hide');
+        splashScreen.setAttribute('aria-hidden', 'true');
+        splashScreen.style.pointerEvents = 'none';
+        unlockPage();
+        setTimeout(() => {
+          if (splashScreen.parentNode) {
+            splashScreen.parentNode.removeChild(splashScreen);
+          }
+          unlockPage();
+        }, splashFade + 100);
+      };
+
+      // Failsafe: remove the hiding splash even if the timer is throttled
+      const autoDismissId = setTimeout(dismissSplash, splashTimer);
+      window.addEventListener('pagehide', unlockPage);
+      window.addEventListener('load', () => {
+        if (splashDismissed) unlockPage();
       });
+
+      const enterAtelierBtn = document.getElementById('enterAtelierBtn');
+      if (enterAtelierBtn) {
+        enterAtelierBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          dismissSplash();
+        });
+      }
     }
   }
 

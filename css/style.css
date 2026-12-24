@@ -2337,16 +2337,19 @@ textarea.form-control {
 .splash-screen.splash-hide {
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
 }
 
 .splash-screen.splash-hide .splash-content {
   transform: scale(1.04);
 }
 
-html.splash-seen .splash-screen {
-  display: none;
+html.splash-seen .splash-screen,
+html.splash-seen #splashScreen.atelier-splash {
+  display: none !important;
 }
 
+html.splash-lock,
 body.splash-lock {
   overflow: hidden;
 }
